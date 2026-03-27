@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finance Dashboard Sidebar</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="finance-dashboards">
+      <aside class="side-bar">
+        <div class="sidebar">
+          <a href="#"
+            ><i class="fas fa-tachometer-alt"></i><span>Dashboards</span></a
+          >
+          <a href="#"><i class="fas fa-wallet"></i><span>Balance</span></a>
+          <a href="#"
+            ><i class="fas fa-exchange-alt"></i><span>Transactions</span></a
+          >
+          <a href="#"><i class="fas fa-chart-line"></i><span>Reports</span></a>
+          <a href="#"><i class="fas fa-coins"></i><span>Investments</span></a>
+          <a href="#"><i class="fas fa-cog"></i><span>Settings</span></a>
+          <a href="#" class="logout"
+            ><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a
+          >
+        </div>
+      </aside>
+      <header class="dashboard-header">
+        <div class="header-logo">
+          <i class="fas fa-chart-line"></i>MyFinance
+        </div>
+
+        <div class="search">
+          <input type="text" placeholder="Search..." />
+          <i class="fas fa-search"></i>
+        </div>
+
+        <div class="header-icons">
+          <a href="#"><i class="fas fa-bell"></i></a>
+          <a href="#" class="lightToggle"><i class="fas fa-moon"></i></a>
+          <a href="#"><i class="fas fa-user-circle"></i></a>
+        </div>
+      </header>
+    </div>
+
+    <div class="dashboard-container">
+      <div class="content-header">
+        <div class="card-header">
+          <h2>Net Worth</h2>
+          <p id="networth">0$</p>
+        </div>
+
+        <div class="card-header">
+          <h2>Savings Goal</h2>
+          <p>Target: $10,000</p>
+          <canvas id="savingGoalTextChart"></canvas>
+          <p id="savingGoalText">0% achieved</p>
+        </div>
+
+        <div class="card-header transaction-card">
+          <h2>Recent Transactions</h2>
+
+          <ul>
+            <li>$200 Salary</li>
+            <li>$ Grocery</li>
+            <li>$ Transport</li>
+            <li>$ Freelance</li>
+            <li>$ Coffee</li>
+          </ul>
+        </div>
+        <div class="card-header bills-card">
+          <h2>Upcoming Bills</h2>
+          <ul>
+            <li>Electricity: $75 (Apr 2)</li>
+            <li>Internet: $(Apr 5)</li>
+            <li>Water: $(Apr 13)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="chart-section">
+        <div class="chart-card">
+          <h2>Revenue Trend</h2>
+          <canvas id="revenueChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+          <h2>Expense Breakdown</h2>
+          <canvas id="expenseChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+          <h2>EarnBalance</h2>
+          <canvas id="earnChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
